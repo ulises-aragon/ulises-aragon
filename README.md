@@ -6,7 +6,7 @@
 
 ---
 
-<img width="300" height="125" alt="RatsGIF" src="https://github.com/user-attachments/assets/a8930bdd-2e95-4ad4-b5d5-cd6dea2f1b9c" />
+<img width="400" height="400" alt="computer-rat" src="https://github.com/user-attachments/assets/f902db5e-d793-47ce-b890-6b2ffb697b80" />
 
 ### About me
 

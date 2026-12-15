@@ -6,6 +6,8 @@
 
 ---
 
+<img width="300" height="125" alt="RatsGIF" src="https://github.com/user-attachments/assets/a8930bdd-2e95-4ad4-b5d5-cd6dea2f1b9c" />
+
 ### Sobre mí
 
 Soy un desarrollador interesado en la ingeniería de software, la inteligencia artificial, el desarrollo de videojuegos y la creación de soluciones para problemas del mundo real.
@@ -36,8 +38,8 @@ Disfruto explorar cómo funcionan las tecnologías internamente, experimentar co
 
 ### Más sobre mí
 
-[GitHub](https://github.com/ulises-aragon) · [Correo](mailto:ulises@ulisesaragon.dev)
+[GitHub](https://github.com/ulises-aragon) · [Portafolio](https://ulisesaragon.dev) · [Correo](mailto:ulises@ulisesaragon.dev)
 
 ---
 
-<sub>Victoryyyy.</sub>
+<sub>Victoryyyy.🕺</sub>

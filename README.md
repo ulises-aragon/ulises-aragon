@@ -6,6 +6,8 @@
 
 ---
 
+<img width="300" height="125" alt="RatsGIF" src="https://github.com/user-attachments/assets/a8930bdd-2e95-4ad4-b5d5-cd6dea2f1b9c" />
+
 ### About me
 
 I'm a developer interested in software engineering, artificial intelligence, game development, and building things that solve real-world problems.
@@ -17,7 +19,7 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
 - Collaborating on game development projects and building interactive experiences.
 - Continuously learning, experimenting, and improving my engineering skills.
 
-### Technologies & Tools
+### Technologies & Tools I Use
 
 **Languages**
 
@@ -27,10 +29,6 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
 
 `Git` · `Linux` · `Neovim` · `Docker` · `.NET` · `React` · `Spring Boot`
 
-**Areas of interest**
-
-`Artificial Intelligence` · `Computer Vision` · `Game Development` · `Backend Development` · `Software Architecture`
-
 ### What I'm working on
 
 - **Applied AI:** Exploring computer vision, data analysis, and AI-assisted solutions for real-world applications.
@@ -38,18 +36,10 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
 - **Software Engineering:** Building applications and experimenting with different architectures and technologies.
 - **Developer Tools:** Improving development workflows through Linux, automation, and open-source tools.
 
-### Beyond the code
-
-I've spent several years exploring game development, particularly with Roblox and Luau, collaborating with other developers and contributing to gameplay systems and interactive mechanics.
-
-I believe the best way to learn is to build, experiment, make mistakes, and understand why things work.
-
-I'm always interested in collaborating, exchanging ideas, and exploring interesting technical challenges.
-
-### Let's connect
+### More about me
 
 [GitHub](https://github.com/ulises-aragon) · [Portfolio](https://ulisesaragon.dev) · [Email](mailto:ulises@ulisesaragon.dev)
 
 ---
 
-<sub>Victoryyyy.</sub>
+<sub>Victoryyyy.🕺</sub>

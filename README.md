@@ -45,7 +45,7 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
 - **Applied AI:** Exploring computer vision, data analysis, and AI-assisted solutions for real-world applications.
 - **Game Development:** Building gameplay systems and exploring the technical aspects of interactive experiences.
 - **Software Engineering:** Building applications and experimenting with different architectures and technologies.
-- **Developer Tools:** Improving development workflows through Linux, automation, and open-source tools.
+- **Developer Tools:** Improving development workflows through automation, and open-source tools.
 
 ### More about me
 
@@ -97,7 +97,7 @@ Disfruto explorar cómo funcionan las tecnologías internamente, experimentar co
 - **IA aplicada:** Explorando visión por computadora, análisis de datos y soluciones asistidas por IA para aplicaciones del mundo real.
 - **Desarrollo de videojuegos:** Construyendo sistemas de gameplay y explorando los aspectos técnicos de las experiencias interactivas.
 - **Ingeniería de software:** Desarrollando aplicaciones y experimentando con diferentes arquitecturas y tecnologías.
-- **Herramientas de desarrollo:** Mejorando mis flujos de trabajo mediante Linux, automatización y herramientas open source.
+- **Herramientas de desarrollo:** Mejorando mis flujos de trabajo mediante automatización y herramientas open source.
 
 ### Más sobre mí
 

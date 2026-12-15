@@ -1,12 +1,23 @@
-# ¡Hola, soy Ulises! ✈️🐀
-
-**Desarrollador de Software y Entusiasta de la IA** · Explorando ideas, construyendo sistemas y aprendiendo haciendo.
-
-[English](README.md) · [Español](README.es.md)
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/f902db5e-d793-47ce-b890-6b2ffb697b80"
+           width="200"
+           alt="Coding rat">
+    </td>
+    <td width="65%" valign="middle">
+      <h1>¡Hola, soy Ulises! ✈️🐀</h1>
+      <strong>Desarrollador de Software y Entusiasta de la IA</strong>
+      <br><br>
+      Explorando ideas, divirtiéndome, aprendiendo un montón cada día.
+      <br><br>
+      <a href="README.md">English</a> ·
+      <a href="README.es.md">Español</a>
+    </td>
+  </tr>
+</table>
 
 ---
-
-<img width="300" height="125" alt="RatsGIF" src="https://github.com/user-attachments/assets/a8930bdd-2e95-4ad4-b5d5-cd6dea2f1b9c" />
 
 ### Sobre mí
 

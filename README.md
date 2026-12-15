@@ -1,12 +1,23 @@
-# Hi, I'm Ulises ✈️🐀
-
-**Software Developer & AI Enthusiast** · Exploring ideas, building systems, learning by doing.
-
-[English](README.md) · [Español](README.es.md)
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/f902db5e-d793-47ce-b890-6b2ffb697b80"
+           width="200"
+           alt="Coding rat">
+    </td>
+    <td width="65%" valign="middle">
+      <h1>Hi, I'm Ulises ✈️🐀</h1>
+      <strong>Software Developer & AI Enthusiast</strong>
+      <br><br>
+      Exploring ideas, having fun, learning a bunch of stuff.
+      <br><br>
+      <a href="README.md">English</a> ·
+      <a href="README.es.md">Español</a>
+    </td>
+  </tr>
+</table>
 
 ---
-
-<img width="400" height="400" alt="computer-rat" src="https://github.com/user-attachments/assets/f902db5e-d793-47ce-b890-6b2ffb697b80" />
 
 ### About me
 

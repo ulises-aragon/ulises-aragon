@@ -13,9 +13,6 @@
       <strong>Software Developer & AI Enthusiast</strong>
       <br><br>
       Exploring ideas, having fun, learning a bunch of stuff.
-      <br><br>
-      <a href="README.md">English</a> ·
-      <a href="README.es.md">Español</a>
     </td>
   </tr>
 </table>
@@ -68,9 +65,6 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
       <strong>Desarrollador de Software y Entusiasta de la IA</strong>
       <br><br>
       Explorando ideas, divirtiéndome, aprendiendo un montón cada día.
-      <br><br>
-      <a href="README.md">English</a> ·
-      <a href="README.es.md">Español</a>
     </td>
   </tr>
 </table>

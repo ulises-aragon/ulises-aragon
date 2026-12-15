@@ -1,3 +1,6 @@
+<details>
+<summary>🇺🇸 English</summary>
+
 <table>
   <tr>
     <td width="35%" align="center" valign="middle">
@@ -50,7 +53,10 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
 ### More about me
 
 [GitHub](https://github.com/ulises-aragon) · [Portfolio](https://ulisesaragon.dev) · [Email](mailto:ulises@ulisesaragon.dev)
+</details>
+<details>
+  <summary>🇸🇻 Español</summary>
+</details>
 
 ---
-
 <sub>Victoryyyy.🕺</sub>

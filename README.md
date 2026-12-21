@@ -1,6 +1,3 @@
-<details open>
-<summary>🇺🇸 English</summary>
-
 <table>
   <tr>
     <td width="35%" align="center" valign="middle">
@@ -13,6 +10,12 @@
       <strong>Software Developer & AI Enthusiast</strong>
       <br><br>
       Exploring ideas, having fun, learning a bunch of stuff.
+      <br><br>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F778BA&vCenter=true&width=400&lines=claude%2C+make+no+errors;%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80;it+works+on+my+machine;git+push+--force+%28sorry%29;%2F%2F+TODO%3A+fix+later;99+little+bugs+in+the+code...;still+trying+to+exit+vim"
+           alt="claude, make no errors · 🐀🐀🐀 · it works on my machine · git push --force (sorry) · // TODO: fix later · 99 little bugs in the code... · still trying to exit vim">
+      <br><br>
+      <a href="https://ulisesaragon.dev"><img src="https://img.shields.io/badge/portfolio-ulisesaragon.dev-F778BA?style=flat-square&logo=astro&logoColor=white" alt="Portfolio: ulisesaragon.dev"></a>
+      <a href="mailto:ulises@ulisesaragon.dev"><img src="https://img.shields.io/badge/email-ulises%40ulisesaragon.dev-242938?style=flat-square" alt="Email"></a>
     </td>
   </tr>
 </table>
@@ -34,11 +37,27 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
 
 **Languages**
 
-`Luau` · `Java` · `C#` · `C++` · `JavaScript` · `TypeScript` · `Rust` · `Python`
+<img src="assets/luau.svg" height="48" alt="Luau" title="Luau">
+<img src="https://skillicons.dev/icons?i=java,cs,cpp,js,ts,rust,py" height="48" alt="Java, C#, C++, JavaScript, TypeScript, Rust, Python">
 
 **Development**
 
-`Git` · `Linux` · `Neovim` · `Docker` · `.NET` · `React` · `Spring Boot`
+<img src="https://skillicons.dev/icons?i=git,linux,neovim,docker,dotnet,react,spring" height="48" alt="Git, Linux, Neovim, Docker, .NET, React, Spring Boot">
+
+### Projects
+
+<a href="https://github.com/ulises-aragon/rust-roguelike">
+  <img align="right" width="320" src="https://github.com/ulises-aragon/rust-roguelike/raw/main/assets/exploring.gif" alt="Exploring a dungeon in the Rust roguelike">
+</a>
+
+- **[Rust Roguelike](https://github.com/ulises-aragon/rust-roguelike)**: a turn-based dungeon crawler in Rust + libtcod. Procedural floors, orcs, trolls and scrolls.
+- **[Director](https://github.com/ulises-aragon/roblox-director)**: a Roblox (Luau) module that auto-loads data ModuleScripts into typed registries.
+- **[Equis Cero](https://github.com/ulises-aragon/equis-cero)**: tic-tac-toe in React. [Play it here](https://equis-cero.netlify.app/).
+- **[API REST Demo](https://github.com/ulises-aragon/apirestdemo)**: a Spring Boot REST API with JWT auth and token revocation.
+
+More on my [portfolio](https://ulisesaragon.dev).
+
+<br clear="right">
 
 ### What I'm working on
 
@@ -47,62 +66,7 @@ I enjoy exploring how technologies work under the hood, experimenting with diffe
 - **Software Engineering:** Building applications and experimenting with different architectures and technologies.
 - **Developer Tools:** Improving development workflows through automation, and open-source tools.
 
-### More about me
-
-[GitHub](https://github.com/ulises-aragon) · [Portfolio](https://ulisesaragon.dev) · [Email](mailto:ulises@ulisesaragon.dev)
-</details>
-<details>
-  <summary>🇸🇻 Español</summary>
-  <table>
-  <tr>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/f902db5e-d793-47ce-b890-6b2ffb697b80"
-           width="200"
-           alt="Coding rat">
-    </td>
-    <td width="65%" valign="middle">
-      <h1>¡Hola, soy Ulises! ✈️🐀</h1>
-      <strong>Desarrollador de Software y Entusiasta de la IA</strong>
-      <br><br>
-      Explorando ideas, divirtiéndome, aprendiendo un montón cada día.
-    </td>
-  </tr>
-</table>
-
 ---
 
-### Sobre mí
-
-Soy un desarrollador interesado en la ingeniería de software, la inteligencia artificial, el desarrollo de videojuegos y la creación de soluciones para problemas del mundo real.
-
-Disfruto explorar cómo funcionan las tecnologías internamente, experimentar con diferentes enfoques y transformar ideas en soluciones prácticas.
-
-- Explorando **IA, visión por computadora y machine learning aplicado**.
-- Desarrollando software, sistemas de gameplay y aplicaciones backend.
-- Colaborando en proyectos de desarrollo de videojuegos y creando experiencias interactivas.
-- Aprendiendo, experimentando y mejorando continuamente mis habilidades de ingeniería.
-
-### Tecnologías y herramientas que suelo usar
-
-**Lenguajes**
-
-`Luau` · `Java` · `C#` · `C++` · `JavaScript` · `TypeScript` · `Rust` · `Python`
-
-**Desarrollo**
-
-`Git` · `Linux` · `Neovim` · `Docker` · `.NET` · `React` · `Spring Boot`
-
-### En qué estoy trabajando
-
-- **IA aplicada:** Explorando visión por computadora, análisis de datos y soluciones asistidas por IA para aplicaciones del mundo real.
-- **Desarrollo de videojuegos:** Construyendo sistemas de gameplay y explorando los aspectos técnicos de las experiencias interactivas.
-- **Ingeniería de software:** Desarrollando aplicaciones y experimentando con diferentes arquitecturas y tecnologías.
-- **Herramientas de desarrollo:** Mejorando mis flujos de trabajo mediante automatización y herramientas open source.
-
-### Más sobre mí
-
-[GitHub](https://github.com/ulises-aragon) · [Portafolio](https://ulisesaragon.dev) · [Correo](mailto:ulises@ulisesaragon.dev)
-</details>
-
----
-<sub>Victoryyyy.🕺</sub>
+<img src="https://media.tenor.com/YLlNpT32hkIAAAAC/natsuki-subaru-re-zero.gif" height="110" alt="Natsuki Subaru pointing up">
+<sub>Victoryyyy.</sub>

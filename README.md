@@ -11,7 +11,7 @@
       <br><br>
       Exploring ideas, having fun, learning a bunch of stuff.
       <br><br>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F778BA&vCenter=true&width=400&lines=claude%2C+make+no+mistakes;%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80;it+works+on+my+machine;git+push+--force+%28sorry%29;%2F%2F+TODO%3A+fix+later;99+little+bugs+in+the+code...;still+trying+to+exit+vim"
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F778BA&vCenter=true&width=400&lines=claude%2C+make+no+mistakes;%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80;it+works+on+my+machine;git+push+--force+%28srry%29;%2F%2F+TODO%3A+fix+later;99+little+bugs+in+the+code...;still+trying+to+exit+vim"
            alt="claude, make no mistakes · 🐀🐀🐀 · it works on my machine · git push --force (sorry) · // TODO: fix later · 99 little bugs in the code... · still trying to exit vim">
       <br><br>
       <a href="https://ulisesaragon.dev"><img src="https://img.shields.io/badge/portfolio-ulisesaragon.dev-F778BA?style=flat-square&logo=astro&logoColor=white" alt="Portfolio: ulisesaragon.dev"></a>
@@ -24,47 +24,45 @@
 
 ### About me
 
-I'm a developer interested in software engineering, artificial intelligence, game development, and building things that solve real-world problems.
+I'm from Santa Ana, El Salvador, and I study Software Development Engineering at the
+Universidad Católica de El Salvador. I've been making games on Roblox since 2020 and taking
+commissions since 2022: more than 25 so far, mostly guns, abilities, inventories and AI that
+fights back.
 
-I enjoy exploring how technologies work under the hood, experimenting with different approaches, and turning ideas into practical solutions.
+Outside Roblox I write backends in Spring Boot and .NET, and lately I've been getting into
+computer vision and other applied AI. I'm still trying to exit vim.
 
-- Exploring **AI, computer vision, and applied machine learning**.
-- Developing software, gameplay systems, and backend applications.
-- Collaborating on game development projects and building interactive experiences.
-- Continuously learning, experimenting, and improving my engineering skills.
-
-### Technologies & Tools I Use
-
-**Languages**
+### What I use
 
 <img src="assets/luau.svg" height="48" alt="Luau" title="Luau">
 <img src="https://skillicons.dev/icons?i=java,cs,cpp,js,ts,rust,py" height="48" alt="Java, C#, C++, JavaScript, TypeScript, Rust, Python">
-
-**Development**
-
+<br>
 <img src="https://skillicons.dev/icons?i=git,linux,neovim,docker,dotnet,react,spring" height="48" alt="Git, Linux, Neovim, Docker, .NET, React, Spring Boot">
 
-### Projects
+### Things I've built
 
 <a href="https://github.com/ulises-aragon/rust-roguelike">
   <img align="right" width="320" src="https://github.com/ulises-aragon/rust-roguelike/raw/main/assets/exploring.gif" alt="Exploring a dungeon in the Rust roguelike">
 </a>
 
-- **[Rust Roguelike](https://github.com/ulises-aragon/rust-roguelike)**: a turn-based dungeon crawler in Rust + libtcod. Procedural floors, orcs, trolls and scrolls.
-- **[Director](https://github.com/ulises-aragon/roblox-director)**: a Roblox (Luau) module that auto-loads data ModuleScripts into typed registries.
-- **[Equis Cero](https://github.com/ulises-aragon/equis-cero)**: tic-tac-toe in React. [Play it here](https://equis-cero.netlify.app/).
-- **[API REST Demo](https://github.com/ulises-aragon/apirestdemo)**: a Spring Boot REST API with JWT auth and token revocation.
+- **[Rust roguelike](https://github.com/ulises-aragon/rust-roguelike)**: a turn-based dungeon
+  crawler. Procedural floors, orcs, trolls, fireball scrolls and saves.
+- **[Director](https://github.com/ulises-aragon/roblox-director)**: point it at a folder and it
+  loads every data module inside into a typed registry. Open source, on Wally.
+- **[Inventory systems](https://ulisesaragon.dev/work/grid-inventory/)**: a Foxhole-style slot
+  inventory built from small reusable parts, and a Tarkov-style grid one.
+- **[Projectile system](https://ulisesaragon.dev/work/projectile-system/)**: bullets that
+  penetrate, ricochet or stop depending on what they hit.
 
-More on my [portfolio](https://ulisesaragon.dev).
+More, with videos, on [ulisesaragon.dev](https://ulisesaragon.dev).
 
 <br clear="right">
 
-### What I'm working on
+### Right now
 
-- **Applied AI:** Exploring computer vision, data analysis, and AI-assisted solutions for real-world applications.
-- **Game Development:** Building gameplay systems and exploring the technical aspects of interactive experiences.
-- **Software Engineering:** Building applications and experimenting with different architectures and technologies.
-- **Developer Tools:** Improving development workflows through automation, and open-source tools.
+- Getting myself into machine learning.
+- Learning computer vision.
+- Becoming an artist.
 
 ---
 

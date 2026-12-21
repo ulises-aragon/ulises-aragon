@@ -1,0 +1,33 @@
+name: Snake
+
+# Redraws the snake eating the contribution graph every day, onto the `output` branch that the README shows.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # pink like the rest of the profile: empty days first, then low to high
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#d63384&color_dots=#ebedf0,#f9c7dd,#f59fc6,#ec6fa8,#d63384
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#f778ba&color_dots=#161b22,#4a1d3a,#7d2c5f,#b83f86,#f778ba
+
+      - uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update the snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

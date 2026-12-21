@@ -39,30 +39,57 @@ computer vision and other applied AI. I'm still trying to exit vim.
 <br>
 <img src="https://skillicons.dev/icons?i=git,linux,neovim,docker,dotnet,react,spring" height="48" alt="Git, Linux, Neovim, Docker, .NET, React, Spring Boot">
 
-### Things I've built
+### Highlighted projects
 
-<a href="https://github.com/ulises-aragon/rust-roguelike">
-  <img align="right" width="320" src="https://github.com/ulises-aragon/rust-roguelike/raw/main/assets/exploring.gif" alt="Exploring a dungeon in the Rust roguelike">
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ulises-aragon/rust-roguelike">
+        <img src="https://github.com/ulises-aragon/rust-roguelike/raw/main/assets/exploring.gif" width="100%" alt="Exploring a dungeon in the Rust roguelike">
+      </a>
+      <h3><a href="https://github.com/ulises-aragon/rust-roguelike">Rust roguelike</a></h3>
+      A turn-based dungeon crawler. Procedural floors, orcs, trolls, fireball scrolls and saves.
+      <br><br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+      <img src="https://img.shields.io/badge/libtcod-242938?style=flat-square" alt="libtcod">
+      <br><br>
+      <a href="https://github.com/ulises-aragon/rust-roguelike/releases/latest">Download</a> ·
+      <a href="https://ulisesaragon.dev/work/rust-roguelike/">More on my portfolio</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ulises-aragon/edl-playground">
+        <img src="assets/edl-playground.gif" width="100%" alt="A capsule enters Earth's atmosphere, opens its parachute and lowers itself to the ground on its engines">
+      </a>
+      <h3><a href="https://github.com/ulises-aragon/edl-playground">EDL Playground</a></h3>
+      Pick a planet and a vehicle, then watch it enter the atmosphere, open its parachute and fly its own landing.
+      <br><br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+      <img src="https://img.shields.io/badge/Bevy-232326?style=flat-square&logo=bevy&logoColor=white" alt="Bevy">
+      <img src="https://img.shields.io/badge/egui-242938?style=flat-square" alt="egui">
+      <br><br>
+      <a href="https://ulisesaragon.dev/work/edl-playground/">More on my portfolio</a>
+    </td>
+  </tr>
+</table>
 
-- **[Rust roguelike](https://github.com/ulises-aragon/rust-roguelike)**: a turn-based dungeon
-  crawler. Procedural floors, orcs, trolls, fireball scrolls and saves.
-- **[Director](https://github.com/ulises-aragon/roblox-director)**: point it at a folder and it
-  loads every data module inside into a typed registry. Open source, on Wally.
-- **[Inventory systems](https://ulisesaragon.dev/work/grid-inventory/)**: a Foxhole-style slot
-  inventory built from small reusable parts, and a Tarkov-style grid one.
-- **[Projectile system](https://ulisesaragon.dev/work/projectile-system/)**: bullets that
-  penetrate, ricochet or stop depending on what they hit.
-
+Also: **[Director](https://github.com/ulises-aragon/roblox-director)**, typed data registries for Roblox ·
+**[Inventory systems](https://ulisesaragon.dev/work/grid-inventory/)** ·
+**[Projectile system](https://ulisesaragon.dev/work/projectile-system/)**.
 More, with videos, on [ulisesaragon.dev](https://ulisesaragon.dev).
-
-<br clear="right">
 
 ### Right now
 
 - Getting myself into machine learning.
 - Learning computer vision.
 - Becoming an artist.
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ulises-aragon/ulises-aragon/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ulises-aragon/ulises-aragon/output/github-snake.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/ulises-aragon/ulises-aragon/output/github-snake.svg">
+</picture>
 
 ---
 

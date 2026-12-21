@@ -67,6 +67,7 @@ computer vision and other applied AI. I'm still trying to exit vim.
       <img src="https://img.shields.io/badge/Bevy-232326?style=flat-square&logo=bevy&logoColor=white" alt="Bevy">
       <img src="https://img.shields.io/badge/egui-242938?style=flat-square" alt="egui">
       <br><br>
+      <a href="https://github.com/ulises-aragon/edl-playground/releases/latest">Download</a> ·
       <a href="https://ulisesaragon.dev/work/edl-playground/">More on my portfolio</a>
     </td>
   </tr>

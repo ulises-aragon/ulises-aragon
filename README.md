@@ -11,8 +11,8 @@
       <br><br>
       Exploring ideas, having fun, learning a bunch of stuff.
       <br><br>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F778BA&vCenter=true&width=400&lines=claude%2C+make+no+errors;%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80;it+works+on+my+machine;git+push+--force+%28sorry%29;%2F%2F+TODO%3A+fix+later;99+little+bugs+in+the+code...;still+trying+to+exit+vim"
-           alt="claude, make no errors · 🐀🐀🐀 · it works on my machine · git push --force (sorry) · // TODO: fix later · 99 little bugs in the code... · still trying to exit vim">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F778BA&vCenter=true&width=400&lines=claude%2C+make+no+mistakes;%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80%F0%9F%90%80;it+works+on+my+machine;git+push+--force+%28sorry%29;%2F%2F+TODO%3A+fix+later;99+little+bugs+in+the+code...;still+trying+to+exit+vim"
+           alt="claude, make no mistakes · 🐀🐀🐀 · it works on my machine · git push --force (sorry) · // TODO: fix later · 99 little bugs in the code... · still trying to exit vim">
       <br><br>
       <a href="https://ulisesaragon.dev"><img src="https://img.shields.io/badge/portfolio-ulisesaragon.dev-F778BA?style=flat-square&logo=astro&logoColor=white" alt="Portfolio: ulisesaragon.dev"></a>
       <a href="mailto:ulises@ulisesaragon.dev"><img src="https://img.shields.io/badge/email-ulises%40ulisesaragon.dev-242938?style=flat-square" alt="Email"></a>
